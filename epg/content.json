@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-08T17:45:08.794153+00:00",
+  "total_sites": 4,
+  "guides": [
+    {
+      "site": "airtelxstream.in",
+      "path": [
+        "airtelxstream.in/airtelxstream.in.xml",
+        "airtelxstream.in/airtelxstream.in.xml.gz"
+      ],
+      "url": [
+        "/airtelxstream.in/airtelxstream.in.xml",
+        "/airtelxstream.in/airtelxstream.in.xml.gz"
+      ],
+      "split": false,
+      "parts": 1,
+      "size_bytes": 15394347,
+      "programmes": 25274,
+      "updated_at": "2026-12-08T17:44:09.590378+00:00"
+    },
+    {
+      "site": "dishtv.in",
+      "path": [
+        "dishtv.in/dishtv.in_part_001.xml",
+        "dishtv.in/dishtv.in_part_002.xml",
+        "dishtv.in/dishtv.in.xml.gz"
+      ],
+      "url": [
+        "/dishtv.in/dishtv.in_part_001.xml",
+        "/dishtv.in/dishtv.in_part_002.xml",
+        "/dishtv.in/dishtv.in.xml.gz"
+      ],
+      "split": true,
+      "parts": 2,
+      "size_bytes": 5098553,
+      "programmes": 19974,
+      "updated_at": "2026-12-08T17:45:08.702688+00:00"
+    },
+    {
+      "site": "tataplay.com",
+      "path": [
+        "tataplay.com/tataplay.com.xml",
+        "tataplay.com/tataplay.com.xml.gz"
+      ],
+      "url": [
+        "/tataplay.com/tataplay.com.xml",
+        "/tataplay.com/tataplay.com.xml.gz"
+      ],
+      "split": false,
+      "parts": 1,
+      "size_bytes": 513453,
+      "programmes": 1151,
+      "updated_at": "2026-12-08T17:44:12.203435+00:00"
+    },
+    {
+      "site": "zee5.com",
+      "path": [
+        "zee5.com/zee5.com.xml",
+        "zee5.com/zee5.com.xml.gz"
+      ],
+      "url": [
+        "/zee5.com/zee5.com.xml",
+        "/zee5.com/zee5.com.xml.gz"
+      ],
+      "split": false,
+      "parts": 1,
+      "size_bytes": 1837970,
+      "programmes": 3293,
+      "updated_at": "2026-12-08T17:44:12.260437+00:00"
+    }
+  ]
+}
