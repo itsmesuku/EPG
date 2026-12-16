@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:19:27.436292+00:00",
+  "generated_at": "2026-12-16T08:47:42.033277+00:00",
   "total_sites": 4,
   "guides": [
     {
@@ -14,9 +14,9 @@
       ],
       "split": false,
       "parts": 1,
-      "size_bytes": 11072304,
-      "programmes": 18187,
-      "updated_at": "2026-12-15T14:19:09.342521+00:00"
+      "size_bytes": 14443973,
+      "programmes": 23886,
+      "updated_at": "2026-12-16T08:47:17.260380+00:00"
     },
     {
       "site": "dishtv.in",
@@ -32,9 +32,9 @@
       ],
       "split": true,
       "parts": 2,
-      "size_bytes": 3307228,
-      "programmes": 12804,
-      "updated_at": "2026-12-15T14:19:27.332326+00:00"
+      "size_bytes": 4830847,
+      "programmes": 19012,
+      "updated_at": "2026-12-16T08:47:41.912427+00:00"
     },
     {
       "site": "tataplay.com",
@@ -48,9 +48,9 @@
       ],
       "split": false,
       "parts": 1,
-      "size_bytes": 365408,
-      "programmes": 623,
-      "updated_at": "2026-12-15T14:19:24.092229+00:00"
+      "size_bytes": 504117,
+      "programmes": 990,
+      "updated_at": "2026-12-16T08:47:37.760418+00:00"
     },
     {
       "site": "zee5.com",
@@ -64,9 +64,9 @@
       ],
       "split": false,
       "parts": 1,
-      "size_bytes": 1389091,
-      "programmes": 2479,
-      "updated_at": "2026-12-15T14:19:25.401334+00:00"
+      "size_bytes": 1701673,
+      "programmes": 3040,
+      "updated_at": "2026-12-16T08:47:39.223422+00:00"
     }
   ]
 }
