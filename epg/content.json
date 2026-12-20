@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:35:58.691950+00:00",
+  "generated_at": "2026-12-20T21:53:18.142640+00:00",
   "total_sites": 4,
   "guides": [
     {
@@ -14,27 +14,25 @@
       ],
       "split": false,
       "parts": 1,
-      "size_bytes": 14652967,
-      "programmes": 24358,
-      "updated_at": "2026-12-19T21:35:38.283845+00:00"
+      "size_bytes": 12890328,
+      "programmes": 21129,
+      "updated_at": "2026-12-20T21:53:06.061180+00:00"
     },
     {
       "site": "dishtv.in",
       "path": [
-        "dishtv.in/dishtv.in_part_001.xml",
-        "dishtv.in/dishtv.in_part_002.xml",
+        "dishtv.in/dishtv.in.xml",
         "dishtv.in/dishtv.in.xml.gz"
       ],
       "url": [
-        "/dishtv.in/dishtv.in_part_001.xml",
-        "/dishtv.in/dishtv.in_part_002.xml",
+        "/dishtv.in/dishtv.in.xml",
         "/dishtv.in/dishtv.in.xml.gz"
       ],
-      "split": true,
-      "parts": 2,
-      "size_bytes": 3827586,
-      "programmes": 15233,
-      "updated_at": "2026-12-19T21:35:58.616716+00:00"
+      "split": false,
+      "parts": 1,
+      "size_bytes": 17715973,
+      "programmes": 10412,
+      "updated_at": "2026-12-20T21:53:12.821185+00:00"
     },
     {
       "site": "tataplay.com",
@@ -48,9 +46,9 @@
       ],
       "split": false,
       "parts": 1,
-      "size_bytes": 813494,
-      "programmes": 1828,
-      "updated_at": "2026-12-19T21:35:55.251806+00:00"
+      "size_bytes": 251741,
+      "programmes": 324,
+      "updated_at": "2026-12-20T21:53:16.812167+00:00"
     },
     {
       "site": "zee5.com",
@@ -64,9 +62,9 @@
       ],
       "split": false,
       "parts": 1,
-      "size_bytes": 1466083,
-      "programmes": 2597,
-      "updated_at": "2026-12-19T21:35:57.023423+00:00"
+      "size_bytes": 1328365,
+      "programmes": 2382,
+      "updated_at": "2026-12-20T21:53:17.742187+00:00"
     }
   ]
 }
